@@ -1,0 +1,15 @@
+{
+  "name": "openpig-okxalpha",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenClaw + OKX OnchainOS narrative-aware auto trader with smart-money resonance, social/news analysis, and automated execution.",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js",
+    "demo": "TRADE_MODE=paper node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}

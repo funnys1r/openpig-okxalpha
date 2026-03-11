@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "skills": {
+    "okx-dex-market": {
+      "source": "okx/onchainos-skills",
+      "sourceType": "github",
+      "computedHash": "ef002523d36aac6a9acafa64d1e005b8aea9adcc38f1ad1bfd3db7fe4a7eb414"
+    },
+    "okx-dex-swap": {
+      "source": "okx/onchainos-skills",
+      "sourceType": "github",
+      "computedHash": "6541e6681e75fe4e20b89914a19f67800ae6c1a6d42bd65de70f0f7eb287fc5c"
+    },
+    "okx-dex-token": {
+      "source": "okx/onchainos-skills",
+      "sourceType": "github",
+      "computedHash": "3e658ee18f9f5bbae524484f4f45506b992d6cd8b7dc25a29a241e02b0201667"
+    },
+    "okx-onchain-gateway": {
+      "source": "okx/onchainos-skills",
+      "sourceType": "github",
+      "computedHash": "4b68d52143388f7aa427ebbdcb44c55eae41925ecb49b8d70097abad36c82adf"
+    },
+    "okx-wallet-portfolio": {
+      "source": "okx/onchainos-skills",
+      "sourceType": "github",
+      "computedHash": "f3214d7f3535004e62a3125cddab17d4dcef0bcc1c6f9527c8171ad5e307b345"
+    },
+    "opennews": {
+      "source": "6551Team/opennews-mcp",
+      "sourceType": "github",
+      "computedHash": "f3e03e15986b9286ecfb41736a39f587bb7756c650a5bec83e2531d26baa9fb2"
+    },
+    "opentwitter": {
+      "source": "6551Team/opentwitter-mcp",
+      "sourceType": "github",
+      "computedHash": "5ef40a8311e2a8214d717bef3bc71e69497b4a8440d848b10fcdba58e0b8fefb"
+    }
+  }
+}

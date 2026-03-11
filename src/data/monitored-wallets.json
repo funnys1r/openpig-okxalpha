@@ -1,0 +1,20 @@
+[
+  {
+    "label": "smart-money-alpha",
+    "address": "0xdemo1",
+    "chain": "base",
+    "note": "测试桩数据联动地址1 (Fallback demo wallet)"
+  },
+  {
+    "label": "whale-degen",
+    "address": "0xdemo2",
+    "chain": "base",
+    "note": "测试桩数据联动地址2 (Fallback demo wallet)"
+  },
+  {
+    "label": "kol-trader",
+    "address": "0xdemo3",
+    "chain": "ethereum",
+    "note": "测试桩数据联动地址3 (Fallback demo wallet)"
+  }
+]
